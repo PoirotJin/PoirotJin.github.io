@@ -336,6 +336,51 @@
       text-decoration: none;
     }
 
+    /* Inline Demo Drawer */
+    .demo-drawer {
+      margin-top: 12px;
+    }
+
+    .demo-drawer summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      user-select: none;
+      transition: all 0.15s ease;
+    }
+
+    .demo-drawer summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .demo-drawer summary:hover {
+      background: #dbeafe;
+    }
+
+    .demo-video-wrap {
+      margin-top: 10px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #0f172a;
+    }
+
+    .demo-video-wrap video {
+      display: block;
+      width: 100%;
+      max-height: 440px;
+      background: #0f172a;
+    }
+
     /* Timeline */
     .timeline {
       background: var(--surface);
@@ -514,7 +559,7 @@
         </article>
 
         <!-- EIDO -->
-        <article class="card">
+        <article class="card" id="eido">
           <div class="card-top">
             <div class="card-title">EIDO <span class="en">— Cross-Morphology Humanoid Retargeting &amp; Certification</span><span class="zh">｜跨形态动作重定向与约束校验</span></div>
             <div class="badges">
@@ -532,10 +577,16 @@
           <div class="card-links">
             <a class="mini-link" href="https://github.com/PoirotJin/Eido-Project" target="_blank" rel="noopener">GitHub Teaser</a>
           </div>
+          <details class="demo-drawer">
+            <summary><span class="en">▶ Watch Demo Video (20s)</span><span class="zh">▶ 播放演示视频（20s）</span></summary>
+            <div class="demo-video-wrap">
+              <video controls playsinline preload="metadata" src="demos/eido_demo.mp4"></video>
+            </div>
+          </details>
         </article>
 
         <!-- Kora -->
-        <article class="card">
+        <article class="card" id="kora">
           <div class="card-top">
             <div class="card-title">Kora <span class="en">— Programmable Motion Generation &amp; Selective Contact Editing</span><span class="zh">｜定量动作生成与局部接触编辑</span></div>
             <div class="badges">
@@ -553,10 +604,16 @@
           <div class="card-links">
             <a class="mini-link" href="https://github.com/PoirotJin/Kora" target="_blank" rel="noopener">GitHub Teaser</a>
           </div>
+          <details class="demo-drawer">
+            <summary><span class="en">▶ Watch Demo Video (37s)</span><span class="zh">▶ 播放演示视频（37s）</span></summary>
+            <div class="demo-video-wrap">
+              <video controls playsinline preload="metadata" src="demos/kora_demo.mp4"></video>
+            </div>
+          </details>
         </article>
 
         <!-- MAGE -->
-        <article class="card">
+        <article class="card" id="mage">
           <div class="card-top">
             <div class="card-title">MAGE <span class="en">— Single-Stage Humanoid Whole-Body Motion Tracking</span><span class="zh">｜单阶段人形全身运动跟踪</span></div>
             <div class="badges">
@@ -573,6 +630,12 @@
           <div class="card-links">
             <a class="mini-link" href="https://github.com/PoirotJin/MAGE" target="_blank" rel="noopener">GitHub Teaser &amp; Demo</a>
           </div>
+          <details class="demo-drawer">
+            <summary><span class="en">▶ Watch Real-Robot Demo (34s)</span><span class="zh">▶ 播放真机演示视频（34s）</span></summary>
+            <div class="demo-video-wrap">
+              <video controls playsinline preload="metadata" src="demos/mage_demo.mp4"></video>
+            </div>
+          </details>
         </article>
 
         <!-- Teacher Motion Priors -->
